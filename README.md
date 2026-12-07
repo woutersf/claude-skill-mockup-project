@@ -40,3 +40,11 @@ Invoke `/mockup` in any Claude Code session inside a client project repo. Claude
 - Claude Code CLI
 - Playwright MCP plugin installed
 - A Dropsolid project repo with a served docroot (local port or platform URL)
+
+## More skills
+
+This plugin is part of the [woutersf-marketplace](https://github.com/woutersf/woutersf-marketplace). Browse it for more Claude Code skills and plugins, or add the whole marketplace at once:
+
+```shell
+/plugin marketplace add woutersf/woutersf-marketplace
+```
